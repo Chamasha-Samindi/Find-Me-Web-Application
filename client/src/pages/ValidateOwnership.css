@@ -1,0 +1,223 @@
+/* Validate Ownership Page Styles */
+.validate-page-container {
+    padding: 2rem;
+    background-color: #f0f2f5;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+}
+
+.validate-content {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    gap: 4rem;
+}
+
+/* Left Sidebar - Stepper */
+.stepper-sidebar {
+    width: 350px;
+    flex-shrink: 0;
+    padding-top: 2rem;
+}
+
+.vertical-step {
+    display: flex;
+    gap: 1rem;
+    padding-bottom: 2rem;
+    position: relative;
+    opacity: 0.6;
+}
+
+.vertical-step.active {
+    opacity: 1;
+}
+
+.vertical-step.completed {
+    opacity: 1;
+}
+
+.step-indicator-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.step-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 4px solid #d1d5db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    z-index: 1;
+}
+
+.vertical-step.active .step-circle {
+    border-color: #3b82f6;
+    /* Blue border */
+}
+
+.vertical-step.completed .step-circle {
+    border-color: #22c55e;
+    background-color: #22c55e;
+    color: white;
+}
+
+.step-line {
+    width: 3px;
+    background-color: #e5e7eb;
+    flex-grow: 1;
+    margin-top: 5px;
+    margin-bottom: -25px;
+    /* Extend to next step */
+}
+
+.vertical-step:last-child .step-line {
+    display: none;
+}
+
+.step-content-box {
+    padding-top: 0.5rem;
+}
+
+.step-header {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #111;
+    margin-bottom: 0.3rem;
+}
+
+.step-subheader {
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+.step-status {
+    font-weight: 700;
+    text-align: right;
+    margin-top: 0.5rem;
+    display: block;
+}
+
+.status-verified {
+    color: #22c55e;
+}
+
+.status-pending {
+    color: #3b82f6;
+}
+
+/* Right Content - Form */
+.form-section {
+    flex-grow: 1;
+    background-color: transparent;
+    padding-top: 1rem;
+}
+
+.form-header-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: #111;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.input-with-icon {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: white;
+    outline: none;
+}
+
+.input-with-icon:focus {
+    border-color: #3b82f6;
+}
+
+.input-question-mark {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 1.2rem;
+    cursor: help;
+}
+
+.file-upload-box {
+    border: 2px dashed #9ca3af;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.file-upload-text {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+.browse-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.privacy-notice {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.privacy-icon {
+    font-size: 2.5rem;
+    color: #3b82f6;
+}
+
+.privacy-text {
+    font-size: 0.9rem;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+.privacy-subtext {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
